@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19T09:04:34.826Z",
-  "origins_ok": 2666,
-  "origins_failed": 848,
-  "total_routes": 166790,
+  "generated": "2026-12-20T09:03:03.102Z",
+  "origins_ok": 2646,
+  "origins_failed": 868,
+  "total_routes": 162551,
   "marker": "set"
 }
